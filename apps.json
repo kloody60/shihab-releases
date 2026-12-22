@@ -16,6 +16,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-22",
+          "localizedDescription": "إصلاح تشغيل الفيديوهات.",
+          "downloadURL": "https://github.com/kloody60/shihab-releases/releases/download/ios-v1.0.2/ShihabTube.ipa",
+          "size": 512947,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-22",
           "localizedDescription": "تصميم جديد بترتيب يوتيوب، واسحب الرئيسية لتحت يجيب لك فيديوهات جديدة.",
@@ -24,7 +32,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "appPermissions": { "entitlements": [], "privacy": {} }
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
