@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f0f0f">
+<title>تركيب ShihabTube</title>
+<meta property="og:title" content="ShihabTube">
+<meta property="og:description" content="يوتيوب بدون إعلانات، للآيفون والأندرويد">
+<meta property="og:image" content="https://raw.githubusercontent.com/kloody60/shihab-releases/main/ios-icon.png">
+<link rel="icon" href="https://raw.githubusercontent.com/kloody60/shihab-releases/main/ios-icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f0f0f;color:#f1f1f1;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:560px;margin:auto;padding:36px 20px 60px}
+header{text-align:center}
+header img{width:96px;height:96px;border-radius:22px}
+h1{font-size:30px;margin:12px 0 0;letter-spacing:-.5px}
+header p{color:#aaa;margin:2px 0 26px}
+.tabs{display:flex;background:#272727;border-radius:12px;padding:4px;margin-bottom:22px}
+.tabs button{flex:1;border:0;background:none;color:#f1f1f1;font:inherit;padding:9px;border-radius:9px;cursor:pointer}
+.tabs button[aria-selected=true]{background:#f1f1f1;color:#0f0f0f;font-weight:600}
+.btn{display:block;width:100%;border:0;text-align:center;text-decoration:none;font:inherit;font-weight:600;padding:13px 16px;border-radius:26px;background:#272727;color:#f1f1f1;margin-top:10px;cursor:pointer}
+.main{background:#ff5a36;color:#140703}
+a:focus-visible,button:focus-visible{outline:3px solid #3ea6ff;outline-offset:2px}
+h2{font-size:20px;margin:30px 0 4px}
+.note{color:#aaa;font-size:15px;margin:6px 0}
+ol{list-style:none;padding:0;margin:14px 0;counter-reset:s}
+li{counter-increment:s;background:#1b1b1b;border-radius:14px;padding:14px 16px;margin-bottom:10px}
+li b:before{content:counter(s) ". "}
+li p{margin:4px 0 0;color:#ccc;font-size:16px}
+.where{float:left;font-size:13px;color:#aaa;border:1px solid #3f3f3f;border-radius:8px;padding:0 8px;margin-right:8px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="https://raw.githubusercontent.com/kloody60/shihab-releases/main/ios-icon.png" alt="">
+<h1 dir="ltr">ShihabTube</h1>
+<p>يوتيوب بدون إعلانات</p>
+</header>
+<div class="tabs" role="tablist">
+<button role="tab" id="t-ios" aria-controls="ios">آيفون</button>
+<button role="tab" id="t-and" aria-controls="and">أندرويد</button>
+</div>
+
+<section id="ios" role="tabpanel" aria-labelledby="t-ios">
+<h2 style="margin-top:0">عندك SideStore؟</h2>
+<p class="note">اضغط الزر، وبعدها ركّب ShihabTube من داخل SideStore. لا تضغطه قبل ما تخلص الخطوات تحت.</p>
+<a class="btn main" href="sidestore://source?url=https://raw.githubusercontent.com/kloody60/shihab-releases/main/apps.json">أضف ShihabTube إلى SideStore</a>
+<button class="btn" id="copy">انسخ رابط المصدر</button>
+
+<h2>أول مرة؟ جهّز الآيفون</h2>
+<p class="note">آبل ما تسمح بالتركيب من المتصفح مباشرة، فتحتاج كمبيوتر مرة وحدة. بعدها كل شي من الجوال. يشتغل على iOS 17 وأحدث.</p>
+<ol>
+<li><span class="where">الآيفون</span><b>نزّل LocalDevVPN</b><p>افتحه واضغط Connect ووافق.</p><a class="btn" href="https://apps.apple.com/app/localdevvpn/id6755608044">افتح App Store</a></li>
+<li><span class="where">الكمبيوتر</span><b>ثبّت iTunes ثم iloader</b><p>افتح هذي الصفحة نفسها من كمبيوتر ويندوز.</p><a class="btn" href="https://www.apple.com/itunes/download/win64">iTunes من آبل</a><a class="btn" href="https://github.com/nab138/iloader/releases/latest/download/iloader-windows-x64.msi">iloader لويندوز</a><p>عندك ماك؟ <a style="color:#3ea6ff" href="https://github.com/nab138/iloader/releases/latest/download/iloader-darwin-universal.dmg">iloader للماك</a>، وما تحتاج iTunes.</p></li>
+<li><span class="where">الكمبيوتر</span><b>ركّب SideStore</b><p>وصّل الآيفون بالسلك واضغط «وثوق». افتح iloader وسجّل بحساب آبل حقك، واختر جهازك، ثم <span dir="ltr">Install SideStore (Stable)</span>.</p></li>
+<li><span class="where">الآيفون</span><b>وثّق الحساب</b><p>الإعدادات ← عام ← VPN وإدارة الأجهزة، واختر حسابك واضغط «وثوق».</p></li>
+<li><span class="where">الآيفون</span><b>شغّل وضع المطوّر</b><p>الإعدادات ← الخصوصية والأمان ← وضع المطوّر. الجوال بيعيد التشغيل.</p></li>
+<li><span class="where">الآيفون</span><b>افتح SideStore</b><p>اضغط Connect في LocalDevVPN أول. سجّل في SideStore بنفس الحساب، وادخل My Apps واضغط <span dir="ltr">7 DAYS</span> جنب SideStore.</p></li>
+<li><span class="where">الآيفون</span><b>أضف ShihabTube</b><p>ارجع لأول الصفحة واضغط الزر البرتقالي.</p></li>
+</ol>
+<h2>كل أسبوع</h2>
+<p class="note">افتح SideStore وجدد التطبيق قبل ما تكمل 7 أيام، وأنت على واي فاي وLocalDevVPN شغال. ما تحتاج الكمبيوتر.</p>
+</section>
+
+<section id="and" role="tabpanel" aria-labelledby="t-and">
+<a class="btn main" href="https://github.com/kloody60/shihab-releases/releases/latest/download/Shihab.apk">نزّل ShihabTube</a>
+<ol>
+<li><b>افتح الملف بعد ما ينزل</b><p>تلقاه في التنزيلات باسم <span dir="ltr">Shihab.apk</span>.</p></li>
+<li><b>اسمح بالتركيب</b><p>لو سألك الجوال عن تطبيقات من هذا المصدر، فعّل السماح وارجع.</p></li>
+<li><b>اضغط تثبيت</b><p>التحديثات بعدها تجيك من داخل التطبيق.</p></li>
+</ol>
+</section>
+</main>
+<script>
+const show=k=>{for(const x of["ios","and"]){document.getElementById(x).hidden=x!==k;document.getElementById("t-"+x).setAttribute("aria-selected",x===k)}};
+document.getElementById("t-ios").onclick=()=>show("ios");
+document.getElementById("t-and").onclick=()=>show("and");
+show(/Android/i.test(navigator.userAgent)?"and":"ios");
+const c=document.getElementById("copy");
+c.onclick=async()=>{const u="https://raw.githubusercontent.com/kloody60/shihab-releases/main/apps.json";
+try{await navigator.clipboard.writeText(u);c.textContent="انتسخ. الصقه في SideStore ← Sources ← +"}catch{prompt("انسخ الرابط:",u)}};
+</script>
+</body>
+</html>
