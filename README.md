@@ -21,7 +21,7 @@
 
 | الملف | الرابط |
 |---|---|
-| ShihabTube للآيفون 1.0.2 | [ShihabTube.ipa](https://github.com/kloody60/shihab-releases/releases/download/ios-v1.0.2/ShihabTube.ipa) |
+| ShihabTube للآيفون 1.1.0 | [ShihabTube.ipa](https://github.com/kloody60/shihab-releases/releases/download/ios-v1.1.0/ShihabTube.ipa) |
 | iTunes من آبل (ويندوز بس) | [iTunes64Setup.exe](https://www.apple.com/itunes/download/win64) |
 | Sideloadly | [ويندوز](https://sideloadly.io/SideloadlySetup64.exe) أو [ماك](https://sideloadly.io/SideloadlySetup.dmg) |
 
@@ -49,6 +49,12 @@
 
 التطبيق يوقف بعد 7 أيام لو ما تجدد. وصّل الآيفون بالكمبيوتر مرة كل أسبوع والكمبيوتر شغال، وSideloadly يجدده لحاله. لو وقف لا تحذفه، وصّله ويرجع وبياناتك باقية.
 
+### حسابك في يوتيوب والتحديثات
+
+- **تسجيل الدخول:** من خانة «أنت». الصفحة صفحة قوقل نفسها، والجلسة تنحفظ في آيفونك بس.
+- **إصلاحات التشغيل:** تنزل للتطبيق لحالها من النت.
+- **نسخة جديدة:** يطلع لك تنبيه داخل التطبيق، وتركّبها من الكمبيوتر بنفس الخطوات فوق القديمة.
+
 ### لو طلعت لك رسالة
 
 | الرسالة | الحل |
@@ -71,8 +77,8 @@
 أبيك تركّب لي تطبيق ShihabTube على الآيفون الموصول بهذا الكمبيوتر (ويندوز). التطبيق مو من App Store، ويتركّب ببرنامج Sideloadly بحساب آبل حقي المجاني. كلمني بالعربي وبخطوات قصيرة.
 
 الملفات، نزّلها من هذي الروابط بس:
-- التطبيق: https://github.com/kloody60/shihab-releases/releases/download/ios-v1.0.2/ShihabTube.ipa
-  SHA256: dd88bb6e8213a27dfd1aa821ea56c6d6ff8296efc3ea4f3a78170eeaad252fe1
+- التطبيق: https://github.com/kloody60/shihab-releases/releases/download/ios-v1.1.0/ShihabTube.ipa
+  SHA256: 5526abb89ee5a3309ac8120488a1ee3bbe407835ca10f5a04312441c21065585
 - iTunes من آبل: https://www.apple.com/itunes/download/win64
 - Sideloadly: https://sideloadly.io/SideloadlySetup64.exe
 
