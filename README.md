@@ -21,7 +21,7 @@
 
 | الملف | الرابط |
 |---|---|
-| ShihabTube للآيفون 1.0.1 | [ShihabTube.ipa](https://github.com/kloody60/shihab-releases/releases/download/ios-v1.0.1/ShihabTube.ipa) |
+| ShihabTube للآيفون 1.0.2 | [ShihabTube.ipa](https://github.com/kloody60/shihab-releases/releases/download/ios-v1.0.2/ShihabTube.ipa) |
 | iTunes من آبل (ويندوز بس) | [iTunes64Setup.exe](https://www.apple.com/itunes/download/win64) |
 | Sideloadly | [ويندوز](https://sideloadly.io/SideloadlySetup64.exe) أو [ماك](https://sideloadly.io/SideloadlySetup.dmg) |
 
@@ -71,8 +71,8 @@
 أبيك تركّب لي تطبيق ShihabTube على الآيفون الموصول بهذا الكمبيوتر (ويندوز). التطبيق مو من App Store، ويتركّب ببرنامج Sideloadly بحساب آبل حقي المجاني. كلمني بالعربي وبخطوات قصيرة.
 
 الملفات، نزّلها من هذي الروابط بس:
-- التطبيق: https://github.com/kloody60/shihab-releases/releases/download/ios-v1.0.1/ShihabTube.ipa
-  SHA256: 45f58dcba0f3fd4533fff662efcc0bdff66b175beb46b33e4e81571e9cf20b1b
+- التطبيق: https://github.com/kloody60/shihab-releases/releases/download/ios-v1.0.2/ShihabTube.ipa
+  SHA256: dd88bb6e8213a27dfd1aa821ea56c6d6ff8296efc3ea4f3a78170eeaad252fe1
 - iTunes من آبل: https://www.apple.com/itunes/download/win64
 - Sideloadly: https://sideloadly.io/SideloadlySetup64.exe
 
